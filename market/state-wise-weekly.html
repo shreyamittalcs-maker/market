@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>State-wise Wholesale Prices Weekly Analysis</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <a href="price-trend.html" class="back-btn">← Back</a>
+
+    <h2>State-wise Wholesale Prices Weekly Analysis</h2>
+
+    <div class="form-box">
+
+        <!-- Commodity -->
+        <label>Select Commodity</label>
+        <select id="commodity-select">
+            <option>Select Commodity</option>
+            <option>Wheat</option>
+            <option>Rice</option>
+            <option>Maize</option>
+            <option>Potato</option>
+        </select>
+
+        <!-- Year -->
+        <label>Year</label>
+        <input type="number" id="year-input" placeholder="Enter Year" value="2025">
+
+        <!-- Month -->
+        <label>Month</label>
+        <select id="month-select">
+            <option>Select Month</option>
+            <option>January</option>
+            <option>February</option>
+        </select>
+
+        <!-- Week -->
+        <label>Week</label>
+        <select id="week-select">
+            <option>Select Week</option>
+            <option>Week 1</option>
+            <option>Week 2</option>
+            <option>Week 3</option>
+            <option>Week 4</option>
+        </select>
+
+        <button class="submit-btn">Submit</button>
+
+    </div>
+
+    <!-- Data Results Section -->
+    <div style="margin-top: 30px;">
+        <h3>Weekly Price Analysis</h3>
+        <table border="1" style="width:100%; border-collapse: collapse;">
+            <thead>
+                <tr style="background:#f2f2f2;">
+                    <th style="padding:10px;">Market (State)</th>
+                    <th style="padding:10px;">Min Price</th>
+                    <th style="padding:10px;">Max Price</th>
+                    <th style="padding:10px;">Modal Price</th>
+                    <th style="padding:10px;">Status</th>
+                </tr>
+            </thead>
+            <tbody id="analysis-table-body">
+                <tr><td colspan="5" style="text-align:center; padding:10px;">Select a commodity and click Submit.</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="market-api.js"></script>
+</body>
+</html>
+<script src="market-api.js"></script> 

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>State-wise Wholesale Prices Monthly Analysis</title>
+    <link rel="stylesheet" href="state-wise-monthly.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <a href="price-trend.html" class="back-btn">← Back</a>
+
+    <h2>State-wise Wholesale Prices Monthly Analysis</h2>
+
+    <div class="form-box">
+
+        <!-- Commodity -->
+        <label>Select Commodity</label>
+        <select id="commodity-select">
+            <option>Select Commodity</option>
+            <option>Wheat</option>
+            <option>Rice</option>
+            <option>Maize</option>
+            <option>Potato</option>
+            <option>Tomato</option>
+        </select>
+
+        <!-- Year -->
+        <label>Year</label>
+        <select id="year-select">
+            <option>2024</option>
+            <option>2025</option>
+        </select>
+        
+
+        <!-- Month -->
+        <label>Month</label>
+        <select id="month-select">
+            <option>Select Month</option>
+            <option>January</option>
+            <option>February</option>
+        </select>
+
+        <!-- Submit -->
+        <button class="submit-btn">Submit</button>
+
+    </div>
+
+    <!-- Data Results Section -->
+    <div style="margin-top: 30px;">
+        <h3>Monthly Price Trends</h3>
+        <table border="1" style="width:100%; border-collapse: collapse;">
+            <thead>
+                <tr style="background:#f2f2f2;">
+                    <th style="padding:10px;">Market (State)</th>
+                    <th style="padding:10px;">Min Price</th>
+                    <th style="padding:10px;">Max Price</th>
+                    <th style="padding:10px;">Modal Price</th>
+                    <th style="padding:10px;">Status</th>
+                </tr>
+            </thead>
+            <tbody id="analysis-table-body">
+                <tr><td colspan="5" style="text-align:center; padding:10px;">Select a commodity and click Submit.</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="market-api.js"></script>
+</body>
+</html>
+<script src="market-api.js"></script> 
